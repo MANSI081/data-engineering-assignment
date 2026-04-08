@@ -13,7 +13,7 @@
 
 ## Project Structure
 - data/ → datasets
-- notebook/ → Google Colab notebook
+- notebooks/ → Google Colab notebook
 
 ## How to Run
 1. Open notebook in Google Colab
